@@ -1,0 +1,18 @@
+{
+  "scenes": [
+    {
+      "background_image": "../assets/scene1.png",
+      "text": [
+        "第一段用一张背景图。",
+        "这一段字幕和配音只覆盖第一个背景。"
+      ]
+    },
+    {
+      "background_image": "../assets/scene2.png",
+      "text": [
+        "第二段可以换成另一张图。",
+        "字幕、配音和背景会继续顺序拼接。"
+      ]
+    }
+  ]
+}

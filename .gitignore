@@ -1,0 +1,15 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Xcode / macOS local state
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Generated local pipeline outputs
+CutCLITool/outputs/
+JianyingWorkflowScripts/

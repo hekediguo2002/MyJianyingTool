@@ -1,0 +1,25 @@
+{
+  "drafts_dir": "/Users/wjr/Movies/JianyingPro/User Data/Projects/com.lveditor.draft",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "voice": {
+    "name": "Ting-Ting",
+    "rate": 180,
+    "gap_us": 250000
+  },
+  "caption": {
+    "font_size": 8,
+    "text_color": "#FFFFFF",
+    "border_color": "#000000",
+    "border_width": 2,
+    "transform_y": -0.72
+  },
+  "visual": {
+    "background_image": "",
+    "background_video": "",
+    "fallback_color": "#111827"
+  },
+  "cutcli": "cutcli"
+}
